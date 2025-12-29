@@ -46,7 +46,7 @@ export default function Sidebar() {
                     />
                 ) : (
                     <h1 className="text-lg font-bold text-primary">
-                        OMNI HEALTH
+                        HealthBoard
                     </h1>
                 )}
             </div>
