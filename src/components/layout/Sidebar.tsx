@@ -16,7 +16,7 @@ import { usePathname } from "next/navigation";
 const menuItems = [
     { label: "Overview", icon: MailOpen, href: "/" },
     { label: "Patients & Capacities", icon: Users, href: "/patients" },
-    { label: "Appointments", icon: Calendar, href: "/appointments" },
+    { label: "Appointments", icon: Calendar, href: "/appointment" },
     { label: "Staff", icon: UserCog, href: "/staff" },
     { label: "Facility Profile", icon: Hospital, href: "/facility" },
     { label: "Analytics", icon: BarChart3, href: "/analytics" },

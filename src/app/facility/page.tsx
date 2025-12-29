@@ -1,0 +1,16 @@
+import Header from "@/components/layout/Header";
+// import PatientTables from "@/components/layout/PatientTables";
+import FacilityProfile from "@/components/layout/Facility";
+
+export default function Facility() {
+    return (
+        <>
+            <Header name="Facility Profile" />
+            <div className="flex-1 overflow-y-auto bg-white p-6">
+                <main className="flex min-h-screen flex-col">
+                    <FacilityProfile />
+                </main>
+            </div>
+        </>
+    );
+}

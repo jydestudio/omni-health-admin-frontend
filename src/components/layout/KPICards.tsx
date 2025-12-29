@@ -1,6 +1,6 @@
 "use client";
 import React from "react";
-import {ChevronRight, TrendingUp, TrendingDown } from "lucide-react";
+import { ChevronRight, TrendingUp, TrendingDown } from "lucide-react";
 
 interface KPICardProps {
     title: string;
@@ -51,7 +51,7 @@ export default function KPICard({ title, value, subtitle, icon, trend, showViewD
                 <div>
                     {/* Title */}
                     <div className="mb-2 text-sm font-medium text-gray-600">{title}</div>
-                    <div className="text-3xl font-bold text-gray-900">{value}</div>
+                    <div className={`text-3xl font-bold text-gray-900 ${!subtitle ? 'mb-4' : ''}`}>{value}</div>
                     {subtitle && (
                         <div className="mt-1 text-sm text-gray-500">{subtitle}</div>
                     )}
